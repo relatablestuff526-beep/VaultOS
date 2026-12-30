@@ -1,4 +1,5 @@
 import SwiftUI
+import CryptoKit
 import UniformTypeIdentifiers
 
 /// Module E: Cryptography Laboratory — local CryptoKit & CommonCrypto workbench.

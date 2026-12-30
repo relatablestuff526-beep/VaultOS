@@ -129,7 +129,7 @@ public enum PasswordEngine {
                 (options.includeSymbols, symbols)
             ]
             for (enabled, setStr) in classes where enabled && chars.count < length {
-                let filtered = setStr.filter { !excludedSet.contains($0) && (!options.excludeAmbiguous || !ambiguous.contains($0)) }
+                let filtered = Array(setStr.filter { !excludedSet.contains($0) && (!options.excludeAmbiguous || !ambiguous.contains($0)) })
                 if !filtered.isEmpty {
                     let idx = try secureRandomIndex(upperBound: filtered.count)
                     chars.append(filtered[idx])
